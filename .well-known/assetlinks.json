@@ -1,1 +1,1 @@
-assetlinks.json
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.anasalimoradi.shabtaz","sha256_cert_fingerprints":["D6:3F:03:70:DA:9F:23:B1:87:D1:DF:E2:BC:24:80:1F:01:75:32:F1:98:A3:18:BB:EB:F3:87:78:ED:42:E6:00"]}},{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.anasalimoradi1392.twa","sha256_cert_fingerprints":["D6:3F:03:70:DA:9F:23:B1:87:D1:DF:E2:BC:24:80:1F:01:75:32:F1:98:A3:18:BB:EB:F3:87:78:ED:42:E6:00"]}}]
